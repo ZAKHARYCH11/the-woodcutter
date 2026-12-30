@@ -1,6 +1,7 @@
 package net.woodcutter.block;
 
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.impl.datagen.client.SoundTypeBuilderImpl;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -10,7 +11,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.woodcutter.Woodcutter;
 
@@ -32,7 +33,7 @@ public class ModBlocks {
         BlockBehaviour.Properties properties = BlockBehaviour.Properties.of()
                 .setId(WOODCUTTER_KEY)
                 .strength(2.0f)
-                .sound(SoundType.WOOD);
+                .sound(BlockSoundSets.WOOD);
 
         WoodcutterBlock block = new WoodcutterBlock(properties);
 

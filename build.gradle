@@ -37,11 +37,11 @@ dependencies {
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
-	compileOnly files("libs/1.1+26.3+fabric.jar")
-	// localRuntime files("libs/1.1+26.3+fabric.jar")
+	compileOnly files("libs/0.1.0+26.4+fabric.jar")
+	// localRuntime files("libs/0.1.0+26.4+fabric.jar")
 
-	compileOnly("mezz.jei:jei-26.3-fabric-api:31.7.0.40")
-	// runtimeOnly("mezz.jei:jei-26.3-fabric:31.7.0.40")
+	compileOnly("mezz.jei:jei-26.4-fabric-api:32.5.0.16")
+	// runtimeOnly("mezz.jei:jei-26.4-fabric:32.5.0.16")
 }
 
 processResources {
